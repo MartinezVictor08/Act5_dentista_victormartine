@@ -26,7 +26,10 @@ class Dentistas extends StatelessWidget {
         centerTitle: true,
         backgroundColor: const Color.fromARGB(255, 81, 255, 246),
         leading: Icon(Icons.flight),
-        actions: [Icon(Icons.favorite)],
+        actions: const[
+        Icon(Icons.favorite ),
+        Icon(Icons.more_vert),
+        ]
       ),
     );
   }
